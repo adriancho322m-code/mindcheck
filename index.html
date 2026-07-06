@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MindCheck - Proyecto Escolar Psiquiatría</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f5f7fa;
+      color: #333;
+      transition: background 0.3s, color 0.3s;
+    }
+    header {
+      background: linear-gradient(90deg, #0077b6, #00b4d8);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+    nav {
+      background: #023e8a;
+      display: flex;
+      justify-content: center;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #90e0ef;
+    }
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #0077b6;
+      border-bottom: 2px solid #00b4d8;
+      padding-bottom: 5px;
+    }
+    button {
+      background: #00b4d8;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      margin: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+    }
+    button:hover {
+      background: #0077b6;
+      transform: scale(1.05);
+    }
+    footer {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+    /* Modo oscuro */
+    .dark-mode {
+      background: #121212;
+      color: #f4f4f4;
+    }
+    .dark-mode section {
+      background: #1e1e1e;
+      color: #f4f4f4;
+      box-shadow: 0 4px 8px rgba(255,255,255,0.1);
+    }
+    .dark-mode nav {
+      background: #222;
+    }
+    .dark-mode header {
+      background: linear-gradient(90deg, #222, #444);
+    }
+    .dark-mode h2 {
+      color: #90e0ef;
+      border-color: #0077b6;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MindCheck - Proyecto Escolar</h1>
+    <p>Todo sobre la Psiquiatría y la salud mental</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#carrera">Carrera</a>
+    <a href="#enfermedades">Enfermedades</a>
+    <a href="#tratamientos">Tratamientos</a>
+    <a href="#quiz1">Quiz 1</a>
+    <a href="#quiz2">Quiz 2</a>
+    <a href="#emocional">Calculadora emocional</a>
+    <a href="#matematica">Calculadora matemática</a>
+    <a href="#galeria">Galería</a>
+    <a href="#ayuda">Ayuda</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bienvenido</h2>
+    <p>La salud mental es tan importante como la salud física. La psiquiatría es la rama de la medicina que se dedica a comprender, diagnosticar y tratar los trastornos mentales. En esta página aprenderás sobre la carrera, las enfermedades más comunes, los tratamientos disponibles y podrás interactuar con quizzes y calculadoras.</p>
+  </section>
+
+  <section id="carrera">
+    <h2>Sobre la carrera de Psiquiatría</h2>
+    <p>La psiquiatría es una especialidad médica que se centra en el diagnóstico, tratamiento y prevención de los trastornos mentales, emocionales y del comportamiento. Para convertirse en psiquiatra, primero se debe estudiar medicina (aproximadamente 6 años) y luego realizar una especialización en psiquiatría (4 años más).</p>
+    <p>El psiquiatra combina conocimientos de biología, psicología y neurociencia para comprender cómo funciona el cerebro y cómo los factores sociales, genéticos y ambientales influyen en la salud mental. Además, trabaja en conjunto con psicólogos, terapeutas ocupacionales y otros profesionales de la salud para brindar una atención integral.</p>
+    <p>Los campos de trabajo incluyen hospitales, clínicas, centros de investigación, universidades y consultas privadas. Es una carrera exigente pero muy gratificante, ya que contribuye directamente al bienestar de las personas.</p>
+  </section>
+
+  <section id="enfermedades">
+    <h2>Enfermedades mentales comunes</h2>
+    <ul>
+      <li><strong>Depresión:</strong> Tristeza profunda, pérdida de interés y falta de energía.</li>
+      <li><strong>Ansiedad:</strong> Nerviosismo excesivo, miedo constante y ataques de pánico.</li>
+      <li><strong>Esquizofrenia:</strong> Alteraciones en la percepción de la realidad, alucinaciones y delirios.</li>
+      <li><strong>Trastorno bipolar:</strong> Cambios extremos de ánimo entre euforia y depresión.</li>
+    </ul>
+  </section>
+
+  <section id="tratamientos">
+    <h2>Tratamientos en Psiquiatría</h2>
+    <p>Los tratamientos pueden incluir:</p>
+    <ul>
+      <li><strong>Psicoterapia:</strong> Conversaciones guiadas para comprender y manejar emociones.</li>
+      <li><strong>Medicamentos:</strong> Antidepresivos, ansiolíticos y antipsicóticos según el caso.</li>
+      <li><strong>Terapias combinadas:</strong> Uso de medicamentos junto con terapia psicológica.</li>
+    </ul>
+  </section>
+
+  <section id="quiz1">
+    <h2>Quiz 1: Psiquiatría</h2>
+    <form id="formQuiz1">
+      <p>1. ¿Qué estudia la psiquiatría?</p>
+      <input type="radio" name="q1" value="correcto"> Trastornos mentales<br>
+      <input type="radio" name="q1" value="incorrecto"> El corazón<br>
+
+      <p>2. ¿Cuántos años dura la carrera de medicina?</p>
+      <input type="radio" name="q2" value="correcto"> 6 años<br>
+      <input type="radio" name="q2" value="incorrecto"> 3 años<br>
+
+      <p>3. ¿Qué ciencia se combina con la psiquiatría?</p>
+      <input type="radio" name="q3" value="correcto"> Psicología<br>
+      <input type="radio" name="q3" value="incorrecto"> Matemáticas<br>
+
+      <p>4. ¿Dónde puede trabajar un psiquiatra?</p>
+      <input type="radio" name="q4" value="correcto"> Hospitales<br>
+      <input type="radio" name="q4" value="incorrecto"> Supermercados<br>
+
+      <p>5. ¿Qué trata la psiquiatría además de emociones?</p>
+      <input type="radio" name="q5" value="correcto"> Comportamiento<br>
+      <input type="radio" name="q5" value="incorrecto"> Gastronomía<br>
+
+      <button type="button" onclick="calificarQuiz('formQuiz1','resultadoQuiz1')">Calificar</button>
+    </form>
+    <p id="resultadoQuiz1"></p>
+  </section>
+
+  <section id="quiz2">
+    <h2>Quiz 2: Emociones y salud mental</h2>
+    <form id="formQuiz2">
+      <p>1. ¿Qué emoción se relaciona con la tristeza profunda?</p>
+      <input type="radio" name="q1" value="correcto">
+      <input type="radio" name="q1" value="incorrecto"> Alegría<br>
+
+      <p>2. ¿Qué emoción se relaciona con miedo constante?</p>
+      <input type="radio" name="q2" value="correcto"> Ansiedad<br>
+      <input type="radio" name="q2" value="incorrecto"> Felicidad<br>
+
+      <p>3. ¿Qué trastorno alterna entre euforia y tristeza?</p>
+      <input type="radio" name="q3" value="correcto"> Bipolaridad<br>
+      <input type="radio" name="q3" value="incorrecto"> Migraña<br>
+
+      <p>4. ¿Qué emoción se calma con respiración profunda?</p>
+      <input type="radio" name="q4" value="correcto"> Ansiedad<br>
+      <input type="radio" name="q4" value="incorrecto"> Alegría<br>
+
+      <p>5. ¿Qué emoción se asocia con felicidad?</p>
+      <input type="radio" name="q5" value="correcto"> Alegría<br>
+      <input type="radio" name="q5" value="incorrecto"> Tristeza<br>
+
+      <button type="button" onclick="calificarQuiz('formQuiz2','resultadoQuiz2')">Calificar</button>
+    </form>
+    <p id="resultadoQuiz2"></p>
+  </section>
+
+  <section id="emocional">
+    <h2>Calculadora emocional</h2>
+    <p>Responde estas preguntas para evaluar tu estado emocional:</p>
+    <p>¿Has sentido tristeza en los últimos días?</p>
+    <button onclick="evaluar('triste')">Sí</button>
+    <button onclick="evaluar('feliz')">No</button>
+
+    <p>¿Te has sentido nervioso o preocupado?</p>
+    <button onclick="evaluar('ansioso')">Sí</button>
+    <button onclick="evaluar('feliz')">No</button>
+
+    <p id="resultadoEmocion"></p>
+  </section>
+
+  <section id="matematica">
+    <h2>Calculadora matemática</h2>
+    <input type="number" id="num1" placeholder="Número 1">
+    <input type="number" id="num2" placeholder="Número 2">
+    <button onclick="operar('+')">+</button>
+    <button onclick="operar('-')">-</button>
+    <button onclick="operar('*')">*</button>
+    <button onclick="operar('/')">/</button>
+    <p id="resultado"></p>
+  </section>
+
+  <section id="galeria">
+    <h2>Galería</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Psychiatry.jpg" width="300">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Mental_health.jpg" width="300">
+  </section>
+
+  <section id="ayuda">
+    <h2>Línea de ayuda en Colombia</h2>
+    <p>Si necesitas apoyo, puedes llamar a:</p>
+    <ul>
+      <li>Línea 106 - Atención en salud mental</li>
+      <li>Teléfono: <a href="tel:018000113113">01 8000 113 113</a></li>
+      <li>Cruz Roja Colombiana: <a href="tel:132">132</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><strong>Elaborado por:</strong> Johan Adrian Guerrero Guiral</p>
+    <p><strong>Curso:</strong> 902</p>
+    <p>Proyecto escolar sobre Psiquiatría - MindCheck © 2026</p>
+    <button onclick="toggleDarkMode()">Modo oscuro</button>
+  </footer>
+
+  <script>
+    function calificarQuiz(formId, resultadoId) {
+      const form = document.getElementById(formId);
+      let correctas = 0;
+      let total = 0;
+      const respuestas = form.querySelectorAll('input[type=radio]:checked');
+      respuestas.forEach(r => {
+        total++;
+        if (r.value === "correcto") correctas++;
+      });
+      document.getElementById(resultadoId).innerText =
+        "Respuestas correctas: " + correctas + " de " + 5;
+    }
+
+    function evaluar(emocion) {
+      let mensaje = "";
+      if (emocion === "feliz") mensaje = "¡Sigue disfrutando tu felicidad!";
+      if (emocion === "triste") mensaje = "Recuerda que siempre hay esperanza, busca apoyo si lo necesitas.";
+      if (emocion === "ansioso") mensaje = "Respira profundo, todo estará bien. Hablar con alguien puede ayudarte.";
+      document.getElementById("resultadoEmocion").innerText = mensaje;
+    }
+
+    function operar(op) {
+      let n1 = parseFloat(document.getElementById("num1").value);
+      let n2 = parseFloat(document.getElementById("num2").value);
+      let res = 0;
+      if (op === "+") res = n1 + n2;
+      if (op === "-") res = n1 - n2;
+      if (op === "*") res = n1 * n2;
+      if (op === "/") res = n1 / n2;
+      document.getElementById("resultado").innerText = "Resultado: " + res;
+    }
+
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>
+
+
